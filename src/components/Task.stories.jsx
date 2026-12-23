@@ -1,4 +1,3 @@
-
 import Task from './Task';
 
 export default {
@@ -13,11 +12,22 @@ export default {
 
 export const Default = {
   args: {
-    task: {
-      id: '1',
-      title: 'Buy milk',
-      state: 'TASK_INBOX',
-    },
+    tasks: [
+      { id: '1', state: 'TASK_INBOX', title: 'Build a date picker' },
+      { id: '2', state: 'TASK_INBOX', title: 'QA dropdown' },
+      {
+        id: '3',
+        state: 'TASK_INBOX',
+        title: 'Write a schema for account avatar component',
+      },
+      { id: '4', state: 'TASK_INBOX', title: 'Export logo' },
+      { id: '5', state: 'TASK_INBOX', title: 'Fix bug in input error state' },
+      {
+        id: '6',
+        state: 'TASK_INBOX',
+        title: 'Draft monthly blog to customers',
+      },
+    ],
   },
 };
 
@@ -40,7 +50,6 @@ export const Archived = {
     },
   },
 };
-
 
 const longTitleString = `This task's name is absurdly large. In fact, I think if I keep going I might end up with content overflow. What will happen? The star that represents a pinned task could have text overlapping. The text could cut-off abruptly when it reaches the star. I hope not!`;
 
